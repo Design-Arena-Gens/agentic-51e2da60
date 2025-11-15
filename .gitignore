@@ -884,6 +884,9 @@ venv.bak/
 *.xml
 *.parquet
 data/
+!data/schema.sql
+!data/sample_products.php
+!data/feature_data.php
 datasets/
 
 # ===== CUSTOM PROJECT FILES =====
